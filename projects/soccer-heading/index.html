@@ -1,0 +1,145 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Soccer heading biomechanics | Alireza Abbasi Ghiri</title><meta name="description" content="Analyzed 322 video-verified headers from 40 participants to assess how contact location and estimated head mass influenced head motion."><style>
+:root{--navy:#132735;--ink:#213a48;--teal:#006b6b;--muted:#51646d;--line:#d6e5e4;--paper:#f0f7f6}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:white;color:var(--ink);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}a{color:var(--teal)}header{background:var(--navy);color:#fff}header a{color:white;text-decoration:none}.wrap{max-width:1120px;margin:auto;padding:0 28px}.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:20px;padding-bottom:20px}.nav a:first-child{font-weight:700}.hero{background:var(--paper);padding:60px 0 42px}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:42px;align-items:center}.kicker{font-size:12px;letter-spacing:.12em;font-weight:750;color:var(--teal);text-transform:uppercase}h1{font-size:clamp(44px,6vw,74px);letter-spacing:-.05em;line-height:1.04;margin:12px 0}h2{font-size:clamp(27px,3.5vw,38px);letter-spacing:-.03em;line-height:1.15;margin:10px 0 18px}h3{font-size:20px;line-height:1.3;margin:6px 0 10px}.lead{font-size:20px;line-height:1.5;color:#39535f}.hero figure{margin:0;background:#fff}.hero figure img{max-height:390px;object-fit:contain}.tags{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}.tags span{font-size:12px;background:white;border:1px solid var(--line);padding:5px 10px;border-radius:20px}.btn{display:inline-block;padding:10px 18px;background:var(--teal);color:white;text-decoration:none;border-radius:5px;font-weight:650}.metrics{display:grid;grid-template-columns:repeat(3,1fr);margin-top:36px;border-top:1px solid var(--line);padding-top:22px;gap:20px}.metric strong{display:block;color:var(--teal);font-size:36px;line-height:1.1;letter-spacing:-.04em}.metric span{font-size:14px;color:var(--muted)}.toc{background:#fff;border-bottom:1px solid var(--line);padding:15px 0}.toc .wrap{display:flex;gap:18px;flex-wrap:wrap}.toc a{font-size:13px;font-weight:650;text-decoration:none}.section{padding:48px 0;border-bottom:1px solid var(--line)}.section p{max-width:900px}.two{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}.two>*{min-width:0}figure{margin:20px 0;border:1px solid var(--line);border-radius:9px;overflow:hidden;background:white}figure img{width:100%;height:auto;display:block}figcaption{font-size:13px;color:var(--muted);padding:13px 15px;background:var(--paper);line-height:1.5}video{display:block;width:100%;background:#17252d;aspect-ratio:4/3;object-fit:contain}.panel{background:var(--paper);border-left:3px solid var(--teal);padding:18px 22px;margin:20px 0}.panel p{margin:5px 0}.comparison{display:grid;grid-template-columns:1fr 1fr;gap:18px}.comparison div{background:var(--paper);padding:22px;border:1px solid var(--line);border-radius:8px}.comparison strong{font-size:30px;color:var(--teal);display:block}.comparison p{margin:5px 0}.fine{font-size:13px;color:var(--muted)}ul.clean{margin:8px 0 0 18px;padding:0}ul.clean li{margin:6px 0}.callout-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:8px}.callout{background:var(--paper);padding:20px;border:1px solid var(--line);border-radius:8px}.callout strong{display:block;color:var(--navy);font-size:19px;margin-bottom:6px}.solution{background:linear-gradient(180deg,#fff,#f0f7f6);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin-top:18px}.solution h3{margin-top:0}.fine{font-size:13px;color:var(--muted)}footer{background:var(--navy);color:white;padding:30px 0}footer a{color:white}.byline{font-size:14px;color:var(--muted)}@media(max-width:720px){.wrap{padding:0 18px}.hero{padding:36px 0}.hero-grid,.two,.comparison,.callout-grid{grid-template-columns:1fr}.metrics{grid-template-columns:1fr;gap:16px}.metric strong{font-size:30px}.section{padding:32px 0}.nav{font-size:14px}.lead{font-size:18px}}@media print{video,.toc,.nav{display:none}.section{break-inside:avoid}}
+
+.result-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0 12px}.result-tabs button{font:inherit;font-size:14px;border:1px solid var(--line);background:white;color:var(--ink);padding:8px 15px;border-radius:5px;cursor:pointer}.result-tabs button[aria-selected=true]{background:var(--teal);color:white;border-color:var(--teal)}.result-tabs button:focus-visible{outline:3px solid #da9e50;outline-offset:3px}[role=tabpanel][hidden]{display:none!important}.location-results figure{margin-top:0}.location-results figure img{width:100%;height:auto;display:block}@media print{.result-tabs{display:none}[role=tabpanel][hidden]{display:block!important}}
+
+#results .result-heading{margin:36px 0 12px;padding-top:22px;border-top:1px solid var(--line);font-size:clamp(22px,2.6vw,28px);letter-spacing:-.025em;color:var(--navy)}
+
+.hero-grid{grid-template-columns:minmax(0,1.12fr) minmax(0,1fr)}
+h1{font-size:clamp(34px,5.3vw,66px)}
+.hero h2{font-size:clamp(24px,3vw,34px)}
+figure a{display:block;cursor:zoom-in}
+figure img{object-fit:contain}
+.section{scroll-margin-top:15px}
+.section>figure,.location-results figure{max-width:910px;margin-inline:auto}
+#problem figure{max-width:760px}
+.toc .wrap{justify-content:space-between;gap:10px}
+.toc a:hover,header a:hover{text-decoration:underline}
+.panel h3{color:var(--teal)}
+.two figure{margin:0}
+.two{margin:22px 0}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding:0;list-style:none}
+.steps li{border-top:2px solid var(--line);padding-top:14px}
+.steps strong{display:block;color:var(--teal);margin-bottom:5px}
+#concept video{aspect-ratio:944/800;background:#111}
+#concept .two{align-items:center}
+#results .result-heading:first-of-type{border:0;margin-top:18px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+@media(max-width:850px){.hero-grid{grid-template-columns:1fr}.hero figure{max-width:550px}.steps{grid-template-columns:1fr;gap:14px}.toc .wrap{display:grid;grid-template-columns:1fr 1fr}.nav{font-size:13px;gap:8px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.section{break-inside:auto}figure{break-inside:avoid}}
+
+body{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,"Liberation Sans",sans-serif}
+h1{font-size:clamp(36px,5vw,64px)}.section>figure.f5{max-width:100%}
+.zoom{display:block;position:relative;border:0;background:white;padding:14px;width:100%;cursor:zoom-in}
+.zoom:after{content:'+';position:absolute;bottom:7px;right:7px;color:var(--teal);border-radius:50%;background:#ffffffec;width:24px;height:24px;line-height:23px;border:1px solid var(--line);font-size:19px}
+.zoom:hover:after{background:var(--teal);color:white}
+:focus-visible{outline:3px solid #d59642;outline-offset:-3px}
+figure img{height:auto;max-height:475px;object-fit:contain}.f5 img{max-height:none}
+figcaption b{color:var(--teal)}.two{align-items:center}
+.captures{align-items:start}.metric strong{font-variant-numeric:tabular-nums}
+.hero figure img{max-height:348px}.tags{gap:6px}.metric span{display:block;margin-top:6px}
+#viewer{position:fixed;inset:0;z-index:10;background:#10232eee;padding:16px;overflow:auto;text-align:center}
+#viewer img{display:block;margin:12px auto;max-width:100%;max-height:82vh;object-fit:contain;background:white;cursor:zoom-in}
+#viewer img.large{max-width:none;max-height:none;width:max(100%,950px);cursor:zoom-out}
+#viewer button{position:sticky;left:0;top:0;border:0;cursor:pointer;padding:10px 20px;border-radius:6px;background:white;color:var(--navy);font-weight:bold;z-index:1}
+#viewer[hidden]{display:none}
+.bar{height:13px;background:#e3edec;margin:6px 0 15px;border-radius:3px;overflow:hidden}
+.bar i{display:block;height:100%;background:#087778}.bar.ref i{background:#556b7a}.bar.screw i{background:#b55631}
+.entry{display:flex;justify-content:space-between;font-size:15px;gap:12px}
+.section .result-tabs{margin-top:12px}.result-tabs button{padding:9px 17px;font-weight:650}
+#compare{padding:18px 22px;background:var(--paper);border-radius:9px}.readout{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.readout b{display:block;font-size:30px;line-height:1.3;color:var(--teal)}.readout span{font-size:14px}
+#compare p{margin:12px 0 0}.f3 img{max-height:438px}
+@media(max-width:720px){.readout{gap:6px}.readout b{font-size:21px}.readout span{font-size:12px}.result-tabs button{padding:8px 11px}#compare{padding:14px}.two{gap:18px}.zoom{padding:7px}.metrics{grid-template-columns:1fr}.hero figure img{max-height:280px}.toc .wrap{gap:7px}.nav a:last-child{white-space:nowrap}}
+@media print{#compare,.zoom:after,#viewer{display:none!important}}
+
+.hero h1{font-size:clamp(35px,4.6vw,58px)}.hero .zoom{padding:6px}
+.hero figure img{max-height:390px}
+.section figure img{max-height:none}.section>figure{max-width:960px}
+.section .zoom{padding:9px}.section .zoom:after{right:0;bottom:0}
+[hidden]{display:none!important}
+.result-tabs{margin-top:18px}.result-tabs button{padding:10px 16px}
+.switch{margin:18px 0}.switch article{background:var(--paper);padding:19px 22px;border-radius:9px}
+.switch article p{margin:6px 0}.switch article figure{margin:16px 0 0}
+.readout{margin:14px 0}.readout b{font-size:clamp(21px,2vw,29px);letter-spacing:-.03em}
+.readout div{border-top:1px solid #bbd8d6;padding-top:10px}
+.stat{color:var(--teal);font-weight:750}
+.stage{display:grid;grid-template-columns:90px minmax(0,1fr);align-items:center;gap:14px;margin:17px 0}
+.stage b{font-size:26px;color:var(--teal);line-height:1.2}
+.stage i{display:block;background:var(--teal);height:9px;border-radius:5px}
+.stage small{display:block;height:9px;background:#e2efef;border-radius:5px;margin:5px 0}
+.stage:last-child i{background:#17394b}
+.stages{padding:3px 20px;border:1px solid var(--line);border-radius:10px}
+#viewer img.large{max-width:none;max-height:none;width:auto;min-width:100%}
+@media(max-width:720px){.switch article{padding:12px}.readout{grid-template-columns:1fr;gap:8px}.readout div{display:flex;justify-content:space-between;align-items:center;gap:10px}.readout b{font-size:19px}.stage{grid-template-columns:58px 1fr;font-size:14px}.stage b{font-size:19px}.result-tabs button{padding:9px 11px;font-size:13px}.stages{padding:0 12px}.section .zoom{padding:3px}.nav a:last-child{white-space:nowrap}.hero h1{font-size:clamp(32px,9vw,46px)}}
+@media print{.switch article[hidden]{display:block!important}.switch article{break-inside:avoid}}
+</style></head>
+<body><header><div class="wrap nav"><a href="../../index.html">Alireza Abbasi Ghiri</a><a href="../../index.html#projects">← All projects</a></div></header>
+<main><section class="hero"><div class="wrap"><div class="hero-grid"><div><div class="kicker">Engineering case study / 07 · 2025</div><h1>Soccer heading biomechanics</h1><h2>How contact location and head mass shape head motion</h2><p class="lead">We paired instrumented mouthguards with video to compare forehead and crown contacts during controlled soccer headers.</p><p class="byline">First author · UT San Antonio</p><div class="tags"><span>Injury biomechanics</span><span>Experimental testing</span><span>Signal analysis</span></div><a class="btn" href="https://doi.org/10.1007/s10439-024-03670-2">Read the journal article ↗</a></div><figure class="f1"><button class="zoom" type="button" aria-label="Enlarge Figure 1. Two ball contact locations, head coordinate system and three example signals"><img width="2034" height="1278" src="assets/fig-01-protocol.png" alt="Two ball contact locations, head coordinate system and three example signals"></button><figcaption><b>Fig. 1</b> &nbsp; Front-high and top-front headers, the sensor coordinate system and the 50 ms motion traces from one trial.</figcaption></figure></div>
+<div class="metrics"><div class="metric"><strong>322</strong><span>Video-verified headers retained for analysis</span></div><div class="metric"><strong>40</strong><span>College-aged participants, 20 female and 20 male</span></div><div class="metric"><strong>3.2 kHz</strong><span>Mouthguard sampling rate during each impact</span></div></div></div></section>
+<nav class="toc" aria-label="Case study sections"><div class="wrap"><a href="#question">01 Question</a><a href="#setup">02 Setup</a><a href="#signals">03 Signals</a><a href="#kinematics">04 Kinematics</a><a href="#mass">05 Head mass</a><a href="#adjustment">06 Adjustment</a><a href="#results">07 Results</a><a href="#contribution">08 Contribution</a></div></nav>
+<div class="wrap"><section class="section" id="question"><div class="kicker">01 / Research question</div><h2>Does the point of contact change the comparison?</h2>
+
+<p>Two headers can produce similar overall linear acceleration while moving the head in different directions. We separated where the ball struck the head from how the head responded, then examined whether estimated head mass helped explain differences between female and male participants.</p>
+<div class="callout-grid"><div class="callout"><strong>Front-high contact</strong>The ball contacts the forehead near the hairline. These headers produced a larger peak linear acceleration along the x-axis.</div><div class="callout"><strong>Top-front contact</strong>The ball contacts the forward part of the crown. These headers produced a larger peak linear acceleration along the z-axis.</div></div>
+<div class="panel"><h3>Why measure direction?</h3><p>The resultant combines all three axes into one magnitude. A change in direction can disappear from that single value, even when two individual components differ significantly.</p></div>
+</section><section class="section" id="setup"><div class="kicker">02 / Controlled laboratory experiment</div><h2>Holding the incoming ball conditions steady</h2>
+
+<p>Forty college-aged participants, 20 female and 20 male, took part in the study. Each had at least one year of heading experience. Participants headed the ball from a standing position under the same nominal launch conditions.</p>
+<ol class="steps"><li><strong>01 &nbsp; Ball delivery</strong>A JUGS machine launched the ball from approximately 40 ft away at a 40° angle. The estimated launch speed was 25 mph and the ball pressure was 8.5 psi.</li><li><strong>02 &nbsp; Familiarization</strong>Each participant completed two warm-up headers to become familiar with the trajectory and adjust their standing position.</li><li><strong>03 &nbsp; Recorded trials</strong>The protocol called for ten headers per participant, one minute apart. Missed deliveries could be repeated. Jumping and lateral headers were excluded.</li></ol>
+<p class="fine">The launch speed was an estimate. The study did not measure a separate incoming ball speed for every contact.</p>
+</section><section class="section" id="signals"><div class="kicker">03 / Instrumentation &amp; verification</div><h2>Matching mouthguard signals to video</h2>
+
+<p>Prevent Biometrics instrumented mouthguards recorded linear acceleration, angular velocity and angular acceleration. A 5 g resultant linear acceleration triggered each recording. The 50 ms trace included 10 ms before the trigger and 40 ms after it.</p>
+<div class="readout"><div><span>Sampling rate</span><b>3,200 Hz</b></div><div><span>Recording window</span><b>50 ms</b></div><div><span>Mean impact duration</span><b>22.4 ms</b></div></div>
+<p>We matched the intervals between sensor events to the contacts visible on video. This let us remove false triggers and unusual headers before assigning the impact location. Two independent video reviews agreed on 84% of location labels. A third review resolved the remaining 16%.</p>
+<div class="panel"><h3>322 headers passed review</h3><p>The dataset contained 170 headers from male participants and 152 from female participants. These are repeated observations from 40 individuals.</p></div>
+</section><section class="section" id="kinematics"><div class="kicker">04 / Signal analysis / Table 2</div><h2>From twelve peak measurements to seven outcomes</h2>
+
+<p>For each signal, we extracted three directional peaks and the peak of the resultant. Select a signal to see the mean ± standard deviation across all 322 accepted headers.</p>
+<div class="switch"><div class="result-tabs" role="group" aria-label="Kinematic measure"><button type="button" aria-pressed="true" aria-controls="measure0">Angular acceleration</button><button type="button" aria-pressed="false" aria-controls="measure1">Angular velocity</button><button type="button" aria-pressed="false" aria-controls="measure2">Linear acceleration</button></div><div aria-live="polite"><article id="measure0" ><h3>Peak angular acceleration (PAA) · rad/s²</h3><div class="readout"><div><span>x-axis</span><b>542 ± 345</b></div><div><span>y-axis</span><b>937 ± 423</b></div><div><span>z-axis</span><b>381 ± 283</b></div></div><p><b>Resultant &nbsp; 1,116 ± 478 rad/s²</b></p><p>The largest directional peak was about the y-axis, consistent with rotation in the sagittal plane.</p></article><article id="measure1" hidden><h3>Peak angular velocity (PAV) · rad/s</h3><div class="readout"><div><span>x-axis</span><b>2.7 ± 1.5</b></div><div><span>y-axis</span><b>5.4 ± 2.2</b></div><div><span>z-axis</span><b>2.3 ± 1.4</b></div></div><p><b>Resultant &nbsp; 6.3 ± 2.3 rad/s</b></p><p>The y-axis also dominated angular velocity. We retained that component and the resultant.</p></article><article id="measure2" hidden><h3>Peak linear acceleration (PLA) · g</h3><div class="readout"><div><span>x-axis</span><b>7.7 ± 3.5</b></div><div><span>y-axis</span><b>4.7 ± 2.9</b></div><div><span>z-axis</span><b>8.7 ± 3.7</b></div></div><p><b>Resultant &nbsp; 11.4 ± 3.8 g</b></p><p>The x and z components exceeded the lateral y component. We retained both and the resultant.</p></article></div></div>
+<p class="fine">The resultant comes from the time history. Individual axes may peak at different times, so combining their separate peak values would give a different quantity.</p>
+</section><section class="section" id="mass"><div class="kicker">05 / Anthropometry &amp; regression</div><h2>How much variation did head mass explain?</h2>
+
+<p>We estimated head mass from body weight using the study’s sex-specific fractions of 8.26% for males and 8.2% for females. Mean estimated mass was 6.3 ± 0.8 kg in the male group and 4.9 ± 0.5 kg in the female group.</p>
+<figure class="f2"><button class="zoom" type="button" aria-label="Enlarge Figure 2. Head mass distributions and scatterplots for seven kinematic outcomes"><img width="2034" height="1083" src="assets/fig-02-mass.png" alt="Head mass distributions and scatterplots for seven kinematic outcomes"></button><figcaption><b>Fig. 2</b> &nbsp; Panel a compares estimated head mass. Panels b–h show the linear fits for the selected acceleration and velocity measures.</figcaption></figure>
+<div class="panel"><h3>Small correlations, even where statistically significant</h3><p>The strongest association was with vertical linear acceleration (r = −0.20, R² = 0.047). Estimated head mass explained about 4.7% of its variation in a simple linear model. Neither angular velocity measure showed a statistically significant correlation with mass.</p></div>
+</section><section class="section" id="adjustment"><div class="kicker">06 / Statistical comparison / Table 5</div><h2>What changed after adjusting for head mass?</h2>
+
+<p>We tested the seven outcomes together using multivariate analysis of variance. The first analysis included sex, contact location and their interaction. The second added estimated head mass as a covariate.</p>
+<div class="switch"><div class="result-tabs" role="group" aria-label="Adjustment model"><button type="button" aria-pressed="true" aria-controls="model0">Without head mass</button><button type="button" aria-pressed="false" aria-controls="model1">With head mass</button></div><div aria-live="polite"><article id="model0" ><h3>Unadjusted analysis</h3><div class="readout"><div><span>Sex</span><b>p = 0.021</b></div><div><span>Location</span><b>p < 0.001</b></div><div><span>Interaction</span><b>p = 0.006</b></div></div><p>All three terms met the study’s 0.05 significance threshold. Contact location had the largest effect size (partial η² = 0.61).</p></article><article id="model1" hidden><h3>Mass-adjusted analysis</h3><div class="readout"><div><span>Sex</span><b>p = 0.235</b></div><div><span>Location</span><b>p < 0.001</b></div><div><span>Interaction</span><b>p = 0.005</b></div></div><p>The overall sex effect no longer reached significance. Head mass was significant (p = 0.038), and the location effect remained large (partial η² = 0.61).</p></article></div></div>
+<p>The sex-by-location interaction remained significant after adjustment. A single average across both contact locations therefore leaves out part of the group comparison.</p>
+</section><section class="section" id="results"><div class="kicker">07 / Results / Figures 3–5</div><h2>Different contact locations, different motion</h2>
+
+<p>Compare the unadjusted and adjusted group means in each figure. Error bars represent 95% confidence intervals. Select any figure to enlarge it.</p><div class="switch"><div class="result-tabs" role="group" aria-label="Soccer results"><button type="button" aria-pressed="true" aria-controls="plot0">Angular acceleration</button><button type="button" aria-pressed="false" aria-controls="plot1">Angular velocity</button><button type="button" aria-pressed="false" aria-controls="plot2">Linear acceleration</button></div><div aria-live="polite"><article id="plot0" ><p>Before adjustment, female participants had 12% higher mean y-axis peaks and 11% higher resultant peaks. The difference was more evident for top-front contacts.</p><figure class="f3"><button class="zoom" type="button" aria-label="Enlarge Figure 3. Peak angular acceleration about the y-axis and its resultant"><img width="1937" height="1081" src="assets/fig-03-angular-acceleration.png" alt="Peak angular acceleration about the y-axis and its resultant"></button><figcaption><b>Fig. 3</b> &nbsp; Peak angular acceleration about the y-axis and its resultant. The panels compare sex groups and impact locations before and after adjustment.</figcaption></figure></article><article id="plot1" hidden><p>Front-high contacts produced 15% higher y-axis peaks and 9% higher resultant peaks than top-front contacts. Neither angular velocity outcome showed a significant main effect of sex.</p><figure class="f4"><button class="zoom" type="button" aria-label="Enlarge Figure 4. Peak angular velocity about the y-axis and its resultant"><img width="1765" height="989" src="assets/fig-04-angular-velocity.png" alt="Peak angular velocity about the y-axis and its resultant"></button><figcaption><b>Fig. 4</b> &nbsp; Peak angular velocity about the y-axis and its resultant. The panels compare sex groups and impact locations before and after adjustment.</figcaption></figure></article><article id="plot2" hidden><p>Front-high headers produced larger x-axis peaks. Top-front headers produced larger z-axis peaks. The location effect was significant for both components but not for the resultant.</p><figure class="f5"><button class="zoom" type="button" aria-label="Enlarge Figure 5. Peak linear acceleration along x and z and the resultant"><img width="1923" height="1502" src="assets/fig-05-linear-acceleration.png" alt="Peak linear acceleration along x and z and the resultant"></button><figcaption><b>Fig. 5</b> &nbsp; Peak linear acceleration along x and z and the resultant. The panels compare sex groups and impact locations before and after adjustment.</figcaption></figure></article></div></div>
+</section><section class="section" id="contribution"><div class="kicker">08 / Engineering contribution</div><h2>What the laboratory comparison established</h2>
+
+<p>Contact location was the strongest factor in the multivariate comparison. Accounting for estimated head mass changed the overall sex comparison, while the directional results still depended on where the ball struck the head.</p>
+<div class="panel"><h3>Scope of the evidence</h3><p>These were controlled standing headers at one nominal launch speed. Head mass was estimated, and players could vary in technique and neck engagement. The recorded motion alone cannot establish concussion risk or predict what happens in competitive play.</p></div>
+<h3>My contribution</h3><p>As first author, I analyzed video-verified mouthguard data, compared directional and resultant peaks, and examined how estimated head mass affected the interpretation of group differences.</p>
+<div class="tags"><span>Instrumented mouthguards</span><span>Video verification</span><span>Signal processing</span><span>Linear regression</span><span>MANOVA</span></div>
+<h3>Publication</h3><p><b>Alireza Abbasi Ghiri</b>, Morteza Seidi, James Wallace, Kelly Cheever and Marzieh Memar. Exploring Sex-Based Variations in Head Kinematics During Soccer Heading. <em>Annals of Biomedical Engineering</em> 53, 891–907 (2025).</p>
+<a class="btn" href="https://doi.org/10.1007/s10439-024-03670-2">Read the published study ↗</a><p class="fine">Figures 1–5 and numerical results from Abbasi Ghiri et al. (2025). © The Author(s), under exclusive licence to Biomedical Engineering Society. DOI 10.1007/s10439-024-03670-2.</p>
+</section></div></main>
+<footer><div class="wrap"><a href="../../index.html#projects">← Return to engineering portfolio</a><a href="../football-head-impacts/">Football head-impact exposure →</a><span>© 2026 Alireza Abbasi Ghiri</span></div></footer>
+<div id="viewer" hidden role="dialog" aria-modal="true" aria-label="Enlarged research figure"><button type="button">Close ×</button><img alt=""></div>
+<script>
+document.querySelectorAll('.switch').forEach(group=>{
+ const tabs=[...group.querySelectorAll('button[aria-controls]')];
+ tabs.forEach((btn,i)=>btn.onclick=()=>{
+  tabs.forEach((t,j)=>{t.setAttribute('aria-pressed',String(i===j));document.getElementById(t.getAttribute('aria-controls')).hidden=i!==j});
+ });
+});
+const viewer=document.getElementById('viewer'), full=viewer.querySelector('img'), exitButton=viewer.querySelector('button');
+let source;
+document.querySelectorAll('.zoom').forEach(btn=>btn.onclick=()=>{
+ source=btn;full.src=btn.firstElementChild.src;full.alt=btn.firstElementChild.alt;
+ full.className='';viewer.hidden=false;document.body.style.overflow='hidden';viewer.scrollTop=0;viewer.scrollLeft=0;exitButton.focus();
+});
+function dismiss(){viewer.hidden=true;document.body.style.overflow='';source.focus({preventScroll:true})}
+exitButton.onclick=dismiss;
+viewer.onclick=e=>{if(e.target===viewer)dismiss()};
+full.onclick=()=>full.classList.toggle('large');
+document.addEventListener('keydown',e=>{if(!viewer.hidden){if(e.key==='Escape')dismiss();if(e.key==='Tab')e.preventDefault()}});
+</script></body></html>
